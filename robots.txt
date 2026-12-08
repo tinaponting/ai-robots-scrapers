@@ -1,0 +1,1302 @@
+# ALLOWED BOTS (Legitimate search engines and browsers)
+User-agent: AdsBot-Google
+User-agent: Google Favicon
+User-agent: Google Site Verifier
+User-agent: Google-InspectionTool
+User-agent: Google-Site-Verification
+User-agent: AdsBot-Google
+User-agent: AdIdxBot
+User-agent: APIs-Google
+User-agent: Feedfetcher-Google
+User-agent: AdsBot-Google-Mobile
+User-agent: Googlebot Smartphone
+User-agent: Googlebot-Image
+User-agent: Googlebot-Mobile
+User-agent: Googlebot-News
+User-agent: Googlebot-Video
+User-agent: Googlebot
+User-agent: Googlebot/2.1
+User-agent: Google-Mobile-Apps
+User-agent: Google-Site-Verification/1.0
+User-agent: Lighthouse
+User-agent: Mediapartners-Google
+User-agent: Google Web Preview
+User-agent: archive.org_bot
+User-agent: BingPreview
+User-agent: Bing Preview bot
+User-agent: Bingbot
+User-agent: bingbot/2.0
+User-agent: BingVideoPreview
+User-agent: BingSapphire
+User-agent: CocCocBot
+User-agent: coccocbot-image
+User-agent: coccocbot-web
+User-agent: coccocbot-web/1.0
+User-agent: coccoc/1.0
+User-agent: DuckDuckBot
+User-agent: DuckDuckBot/1.1
+User-agent: DuckDuckGo-Favicons-Bot
+User-agent: Mobile DuckDuckGo
+User-agent: DuckDuckBot-Https/1.1
+User-agent: Ecosia
+User-agent: EcosiaBot
+User-agent: Ecosia android
+User-agent: Edg
+User-agent: Microsoft Preview
+User-agent: Firefox
+User-agent: FxiOS
+User-agent: GibiruBot
+User-agent: ia_archiver
+User-agent: Instagram
+User-agent: Konqueror
+User-agent: LinkedInBot
+User-agent: Maxthon
+User-agent: Midori
+User-agent: MojeekBot
+User-agent: OPR
+User-agent: Pinterest
+User-agent: Qwantbot/1.0
+User-agent: Qwantbot-news/2.0
+User-agent: Safari
+User-agent: SamsungBrowser
+User-agent: Seamonkey
+User-agent: Swisscows
+User-agent: Vivaldi
+User-agent: WebwikiBot
+Allow: /
+
+# BLOCKED BOTS (AI scrapers and malicious crawlers)
+User-agent: __usage_ai-training
+User-agent: *
+User-agent: .ai
+User-agent: -ai
+User-agent: _ai
+User-agent: ai.
+User-agent: ai-
+User-agent: ai_
+User-agent: ai=
+User-agent: 360 AI
+User-agent: 360 AI Research
+User-agent: 360AI browser
+User-agent: 360AI Search
+User-agent: 360Spider
+User-agent: Abacus AI Deep Agent
+User-agent: AcademicBotRTU
+User-agent: AddSearchBot
+User-agent: Agent 3
+User-agent: Agent API
+User-agent: Agent GPT
+User-agent: Agent Middleware
+User-agent: Agent-
+User-agent: Agent-3
+User-agent: Agent-E
+User-agent: AgentB
+User-agent: AgentDataBot
+User-agent: AgentGPT
+User-agent: Agentic
+User-agent: Agentic Deep Research
+User-agent: Agentic RAG
+User-agent: Agentic RAG with LangGraph
+User-agent: Agentic RAG with Reasoning
+User-agent: Agentic-RAG
+User-agent: AgentQL
+User-agent: AgentTimes
+User-agent: AhrefsBot/7.0
+User-agent: AI Agent
+User-agent: AI Agentic RAG Pipeline
+User-agent: AI agents
+User-agent: AI Article Writer
+User-agent: AI Assistant
+User-agent: AI Chat
+User-agent: AI Chatbot
+User-agent: AI Content Detector
+User-agent: AI copilot
+User-agent: AI Crawler
+User-agent: AI Data Scraper
+User-agent: AI Deep Research Agent
+User-agent: AI Detection
+User-agent: AI Dungeon
+User-agent: AI Ghostwriter
+User-agent: AI guardrails
+User-agent: AI Journalist
+User-agent: AI Journalist Agent
+User-agent: AI Legion
+User-agent: AI RAG
+User-agent: AI SEO Crawler
+User-agent: AI Training
+User-agent: AI Web Scraper
+User-agent: AI Website Screenshot
+User-agent: AI Writer
+User-agent: ai-agent-playwright
+User-agent: AI-Content-Detector
+User-agent: AI-Crawler
+User-agent: ai-crawlers-training
+User-agent: ai-proxy
+User-agent: ai-web-scraper
+User-agent: ai-writer
+User-agent: AI2 Bot
+User-agent: AI2Bot
+User-agent: AI2Bot-DeepResearchEval
+User-agent: ai2thor
+User-agent: AIBot
+User-agent: aiHitBot
+User-agent: AIMatrix
+User-agent: airesearchbot
+User-agent: AIScraper
+User-agent: AI-Scraper
+User-agent: AI Scraper
+User-agent: AITraining
+User-agent: AIWebIndex
+User-agent: AIWebIndex-Agent/2.0
+User-agent: AIWebIndex/2.0
+User-agent: AkiraBot
+User-agent: Alexa
+User-agent: AlexaTM
+User-agent: Alphalens Bot
+User-agent: Alice Yandex
+User-agent: AliGenie
+User-agent: AliyunSec
+User-agent: AliyunSecBot
+User-agent: Ai2Bot-Dolma
+User-agent: Alpha AI
+User-agent: AlphaAI
+User-agent: Amazon Bedrock AgentCore Browser
+User-agent: amazon-kendra
+User-agent: AmazonBedrock
+User-agent: amazon-QBusiness
+User-agent: Amazonbot
+User-agent: AmazonBuyForMe
+User-agent: AmazonKnowledgeBasesRetriever
+User-agent: Amelia
+User-agent: Amzn-SearchBot
+User-agent: Amzn-User
+User-agent: amzn.to
+User-agent: anchor
+User-agent: Andibot
+User-agent: Angular
+User-agent: Anomura
+User-agent: Anonymous AI
+User-agent: Anon AI
+User-agent: anonymous AI chatbot
+User-agent: anthropic bot
+User-agent: Anthropic Computer Use
+User-agent: Anthropic-Claude
+User-agent: AnthropicBot
+User-agent: AnyPicker
+User-agent: AnyPicker - A.I
+User-agent: AnythingLLM
+User-agent: Anyword
+User-agent: APIC Agent
+User-agent: ApifyBot
+User-agent: ApifyWebsiteContentCrawler
+User-agent: Apple-GenAI
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Applebot/0.1
+User-agent: Aranet-SearchBot
+User-agent: ARC-AGI-2
+User-agent: arcee-ai/maestro-reasoning
+User-agent: Aria AI
+User-agent: Aria Browse
+User-agent: Aria browse Aria AI
+User-agent: Aria browser AI
+User-agent: Articoolo
+User-agent: Ask AI
+User-agent: Ask.py
+User-agent: Atlassian
+User-agent: Atlassian Rovo
+User-agent: atlassian-bot
+User-agent: atomic-agent
+User-agent: Auto-GPT
+User-agent: AutoGen
+User-agent: AutoGLM
+User-agent: AutoGLM Rumination
+User-agent: AutoGPT
+User-agent: Automated Writer
+User-agent: AutoML
+User-agent: Autonomous RAG
+User-agent: AutoRAG
+User-agent: AutoScraper
+User-agent: AutoWebGLM
+User-agent: Awario
+User-agent: AwarioRssBot
+User-agent: AwarioSmartBot
+User-agent: AWS bedrock
+User-agent: AWS Trainium
+User-agent: Aya Vision
+User-agent: Azure
+User-agent: Azure AI Search
+User-agent: Azure OpenAI
+User-agent: AzureAI-SearchBot
+User-agent: AzureAISearchRetriever
+User-agent: BabyAGI
+User-agent: BabyCatAGI
+User-agent: BardBot
+User-agent: Basic RAG
+User-agent: Bedrock
+User-agent: bedrockbot
+User-agent: Big Sur
+User-agent: Bigsur
+User-agent: bigsur.ai
+User-agent: BixelBot
+User-agent: Botsonic
+User-agent: Bravebot
+User-agent: Brightbot
+User-agent: Brightbot 1.0
+User-agent: Browser MCP Agent
+User-agent: Browserbase
+User-agent: Browser Use
+User-agent: BuddyBot
+User-agent: Bytebot
+User-agent: ByteDance
+User-agent: Bytespider
+User-agent: CarynAI
+User-agent: CatBoost
+User-agent: CC-Crawler
+User-agent: CCBot
+User-agent: ccbot
+User-agent: Celia
+User-agent: Ceramic TerraCotta Crawler
+User-agent: Chai
+User-agent: Channel3Bot
+User-agent: Character
+User-agent: Character-AI
+User-agent: Charstar AI
+User-agent: Chat2DB-Agent
+User-agent: ChatAnthropic
+User-agent: Chatbot
+User-agent: ChatGenie
+User-agent: ChatGLM
+User-agent: ChatGLM-Spider
+User-agent: ChatGPT
+User-agent: ChatGPT 4.5
+User-agent: ChatGPT 5
+User-agent: ChatGPT Agent
+User-agent: ChatGPT Atlas
+User-agent: ChatGPT Operator
+User-agent: ChatGPT Plus
+User-agent: ChatGPT Retrieval
+User-agent: ChatGPT Scraper
+User-agent: ChatGPT search
+User-agent: ChatGPT-Browser
+User-agent: ChatGPT-User
+User-agent: ChatLLM
+User-agent: ChatOpenAI
+User-agent: Chatsonic
+User-agent: ChatUp AI
+User-agent: ChatUser
+User-agent: CheerioCrawler
+User-agent: Chinchilla
+User-agent: Cici
+User-agent: Clara
+User-agent: Claude
+User-agent: Claude 5
+User-agent: Claude Agent
+User-agent: Claude Code
+User-agent: Claude Computer Use
+User-agent: Claude Fable
+User-agent: Claude Haiku
+User-agent: Claude LLM
+User-agent: Claude Opus
+User-agent: Claude Research Bot
+User-agent: Claude Sonnet
+User-agent: Claude-Code
+User-agent: Claude-RAG
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Claude-Web
+User-agent: claude.ai
+User-agent: ClaudeBot
+User-agent: Clawbot
+User-agent: ClawbotLeadScan
+User-agent: ClearScope
+User-agent: Clearview
+User-agent: Cloudflare AutoRAG
+User-agent: Cloudflare Browser Rendering
+User-agent: cloudflare-ai-search
+User-agent: Cloudflare-AutoRAG
+User-agent: CloudflareBrowserRenderingCrawler
+User-agent: CloudVertexBot
+User-agent: Code
+User-agent: Cognitive AI
+User-agent: Cognitive AI engine
+User-agent: Cohere
+User-agent: Cohere Chat
+User-agent: Cohere LLM
+User-agent: Cohere RAG
+User-agent: Cohere-Command
+User-agent: cohere-training-data-crawler
+User-agent: Command-A-Reasoning
+User-agent: Compass
+User-agent: content crawler spider
+User-agent: Content Harmony
+User-agent: Content King
+User-agent: Content Optimizer
+User-agent: Content Samurai
+User-agent: Content Scraper GPT
+User-agent: ContentAtScale
+User-agent: ContentBot
+User-agent: Contentedge
+User-agent: ContentShake
+User-agent: Conversion AI
+User-agent: Copilot
+User-agent: CopilotBot
+User-agent: CopilotNative
+User-agent: CopilotSapphire
+User-agent: copy.ai
+User-agent: CopyAI
+User-agent: Copymatic
+User-agent: Copyscape
+User-agent: CoreWeave
+User-agent: Corrective RAG
+User-agent: Cotoyogi
+User-agent: Coveobot
+User-agent: CRAB
+User-agent: CragCrawler
+User-agent: Crawl web content
+User-agent: Crawl4AI
+User-agent: Crawl4ai
+User-agent: CrawlGPT
+User-agent: CrawlQ AI
+User-agent: Crawlspace
+User-agent: Crew AI
+User-agent: CrewAI
+User-agent: Crushon AI
+User-agent: cURL
+User-agent: Cursor
+User-agent: Cypex
+User-agent: DALL-E
+User-agent: DarkBARD
+User-agent: DarkBard
+User-agent: DarkBERT
+User-agent: DarkGPT
+User-agent: DataFor
+User-agent: DataForAI
+User-agent: DataForSeoBot
+User-agent: dataminr
+User-agent: DataProvider
+User-agent: dataprovider
+User-agent: dataprovider spider
+User-agent: dataproviderbot
+User-agent: Datenbank Crawler
+User-agent: Deep AI
+User-agent: Deep Research
+User-agent: Deep Think
+User-agent: DeepAI
+User-agent: DeepL
+User-agent: DeepL Agent
+User-agent: DeepMind
+User-agent: DeepResearch
+User-agent: DeepSeek
+User-agent: Deepseek Agent
+User-agent: DeepSeek Chat
+User-agent: DeepSeek Coder
+User-agent: DeepSeek-LLM
+User-agent: DeepSeek-R1
+User-agent: deepseek-r1-distill-llama
+User-agent: DeepSeek-V3.1
+User-agent: deepseek/deepseek-v3.2-exp
+User-agent: DeepSeekBot
+User-agent: DeepSeekBot/1.0
+User-agent: DeepSeekV2.5-Chat
+User-agent: DeerFlow
+User-agent: DepolarizingGPT
+User-agent: Devin
+User-agent: devin
+User-agent: Devstral
+User-agent: DiaBrowser
+User-agent: DialoGPT
+User-agent: DialoGPT-medium
+User-agent: Diffbot
+User-agent: diffbot
+User-agent: Diffbot-User
+User-agent: digitaloceangenai-crawler
+User-agent: DigitalOceanGenAICrawler
+User-agent: DocsGPTOnyx
+User-agent: dolly
+User-agent: Dolma
+User-agent: domains-distillery/1.0
+User-agent: Dots Chatbot
+User-agent: Doubao
+User-agent: Doubao AI
+User-agent: DoubaoBot
+User-agent: Duck.ai
+User-agent: DuckAssistBot
+User-agent: duckassistbot
+User-agent: DuckDuckGo Chat
+User-agent: DuckDuckGo LangChain Bot
+User-agent: DuckDuckGo-Enhanced
+User-agent: eCatch
+User-agent: Echobot
+User-agent: Echobot Bot
+User-agent: Exa AI Search
+User-agent: Echobox
+User-agent: EchoboxBot
+User-agent: ElasticsearchRetriever
+User-agent: ElevenlabsCrawler
+User-agent: Elixir
+User-agent: ElizaAI-Bot/1.0
+User-agent: ERNIE
+User-agent: ErnieBot
+User-agent: ERNIEBot
+User-agent: Evil GPT-
+User-agent: Evil-GPT
+User-agent: EvilGPT
+User-agent: ExaSearchBot
+User-agent: Extractor
+User-agent: Extended GPT Scraper
+User-agent: FAISS
+User-agent: FacebookBot
+User-agent: FacebookBot/1.0
+User-agent: FacebookExternalHit
+User-agent: facebookexternalhit
+User-agent: facebookexternalhit/1.1
+User-agent: Factset
+User-agent: Factset_spyderbot
+User-agent: Falcon
+User-agent: Fastai
+User-agent: FastGPT
+User-agent: Firebase
+User-agent: Firecrawl
+User-agent: FirecrawlAgent
+User-agent: Fireworks
+User-agent: FIRE-1
+User-agent: FIRE-1 Agent
+User-agent: Finbot
+User-agent: Flux
+User-agent: Flux Operator
+User-agent: Flyriver
+User-agent: flyriverbot/1.1
+User-agent: Frase AI
+User-agent: FraudGPT
+User-agent: FriendlyCrawler
+User-agent: Gato
+User-agent: Gato GraphQL
+User-agent: GeistHaus-PageFetcher
+User-agent: Gemini
+User-agent: Gemini Agentic RAG
+User-agent: Gemini URL Context
+User-agent: Gemini-Ai
+User-agent: Gemini-Deep-Research
+User-agent: Gemini-User
+User-agent: Gemini-Vertex
+User-agent: Gemma
+User-agent: Gen AI
+User-agent: gen-ai
+User-agent: GenAI
+User-agent: GenAI Chat
+User-agent: GenAI RAG
+User-agent: Generative
+User-agent: Genspark
+User-agent: Gentoo-chat
+User-agent: gentoo-chat
+User-agent: GhostGPT
+User-agent: Ghostwriter
+User-agent: GigaChat
+User-agent: GLM
+User-agent: GLM-
+User-agent: GLM-Bot
+User-agent: Go
+User-agent: gobrowser
+User-agent: GodMode
+User-agent: Google Gemini
+User-agent: Google-Agent
+User-agent: google-agent
+User-agent: Google-CloudVertexBot
+User-agent: Google-Extended
+User-agent: Google-Firebase
+User-agent: Google-Gemini-CLI
+User-agent: Google-NotebookLM
+User-agent: GoogleAgent URL Context
+User-agent: GoogleAgent-Mariner
+User-agent: GoogleAgent-URLContext
+User-agent: GoogleOther
+User-agent: Goose
+User-agent: GPT
+User-agent: GPT Chat
+User-agent: GPT Image
+User-agent: GPT OSS
+User-agent: GPT Researcher
+User-agent: GPT Scraper
+User-agent: GPT-
+User-agent: GPT-crawler
+User-agent: gpt-crawler
+User-agent: GPT-Image
+User-agent: GPT-oss
+User-agent: GPT-Qwen Deep Research
+User-agent: GPT-Shield-AI-Plagiarism-Detector
+User-agent: GPTAnon
+User-agent: GPTBot
+User-agent: GPTZero
+User-agent: Grafana
+User-agent: Grammarly
+User-agent: GraphQL
+User-agent: Grendizer
+User-agent: Grok
+User-agent: Grok AI chatbot
+User-agent: Grok DeepSearch
+User-agent: Grok Imagine
+User-agent: Grok-
+User-agent: Grok-DeepSearch
+User-agent: GrokAI
+User-agent: GrokBot
+User-agent: Groq
+User-agent: Groq-Bot
+User-agent: GT Bot
+User-agent: GTBot
+User-agent: hada.news
+User-agent: Haystack - deepset AI
+User-agent: Haystack RAG Pipeline
+User-agent: Headful AI
+User-agent: Headless AI
+User-agent: Headless AI Agent
+User-agent: Hemingway Editor
+User-agent: HenkBot
+User-agent: HenkBot/Valyu AI
+User-agent: Hermes Agent
+User-agent: HttpClient
+User-agent: Hugging
+User-agent: Hugging Face
+User-agent: hugging-face-ai
+User-agent: HuggingChat
+User-agent: HuggingFace-Bot
+User-agent: huggingfacebot
+User-agent: HUNT-Bot
+User-agent: Hunyuan
+User-agent: Hunyuan Image
+User-agent: Hunyuan Research Agent
+User-agent: Hunyuan-7B-Instruct
+User-agent: Hunyuan-Large-Instruct
+User-agent: HunyuanBot
+User-agent: hybrid LLM
+User-agent: Hybrid Search RAG
+User-agent: HyperAgent
+User-agent: Hyperbrowser
+User-agent: Hypotenuse 
+User-agent: iAsk
+User-agent: iAskAI-Crawler
+User-agent: iAskBot
+User-agent: iaskspider
+User-agent: iaskspider/2.0
+User-agent: IbouBot
+User-agent: ICC-Crawler
+User-agent: Ideogram
+User-agent: ImageGen
+User-agent: ImageGPT
+User-agent: Imagen
+User-agent: ImagesiftBot
+User-agent: imagespider
+User-agent: ImageSpider
+User-agent: img2dataset
+User-agent: imgproxy
+User-agent: inclusionai
+User-agent: Inferkit
+User-agent: INK Editor
+User-agent: INKforall
+User-agent: Instructor
+User-agent: instructor-php
+User-agent: IntelliSeek
+User-agent: IntelliSeek.ai
+User-agent: ips-agent
+User-agent: ISSCyberRiskCrawler
+User-agent: Jamba
+User-agent: Jambabot
+User-agent: Janitor AI
+User-agent: JanitorAI
+User-agent: Jasper
+User-agent: JasperAI
+User-agent: JDCloudWobot
+User-agent: JenkersBot
+User-agent: Jenni AI
+User-agent: JournalistBot
+User-agent: Julius AI
+User-agent: June
+User-agent: Kafkai
+User-agent: Kaggle
+User-agent: Kaggle agent
+User-agent: Kagi AI
+User-agent: Kagi LLM
+User-agent: kagi-fetcher
+User-agent: kAIzr
+User-agent: kAIzr-registry
+User-agent: Kangaroo
+User-agent: Kangaroo Bot
+User-agent: Kangaroo-Bot
+User-agent: KasadaBot
+User-agent: KawaiiGPT
+User-agent: Keenable-User
+User-agent: KeenableBot
+User-agent: Kernel
+User-agent: kernel-searchbot
+User-agent: KernelSearchBot
+User-agent: Keyword Density AI
+User-agent: Keyword-Density-Bot
+User-agent: KI-Crawler
+User-agent: Kimi
+User-agent: Kimi Agentic
+User-agent: Kimi Claw
+User-agent: Kimi Search
+User-agent: Kimi Web Search
+User-agent: Kimi-Agent
+User-agent: Kimi-SearchBot
+User-agent: Kimi-User
+User-agent: Kimi-VL
+User-agent: KimiBot
+User-agent: Kingsoft-LLM
+User-agent: Kinic-Bot
+User-agent: Klaviyo
+User-agent: KlaviyoAIBot
+User-agent: Knowledge
+User-agent: Knowledge Graph
+User-agent: knowledge graph
+User-agent: knowledge-base
+User-agent: Knowledge-graph RAG
+User-agent: KnowledgeAgent
+User-agent: KnowledgeGraphBot
+User-agent: KoalaBot
+User-agent: KomoBot
+User-agent: Kruti
+User-agent: KunatoCrawler
+User-agent: laion-huggingface-processor
+User-agent: LAION-huggingface-processor
+User-agent: LAIONDownloader
+User-agent: LangChain
+User-agent: LangChain Agent
+User-agent: LangChain Python
+User-agent: Langchain raptor
+User-agent: langchain_ollama
+User-agent: langchain-google-genai
+User-agent: langchain-ollama
+User-agent: langchain-openai
+User-agent: langchain-perplexity
+User-agent: LangChain-Ruby
+User-agent: langchain-scrapeless
+User-agent: LangExtract
+User-agent: langextract
+User-agent: Langfuse
+User-agent: LangGraph JS
+User-agent: LangGraph Python
+User-agent: LangSmith
+User-agent: Lensa
+User-agent: Leonadro
+User-agent: Librarian Bot
+User-agent: Lightpanda
+User-agent: LightRAG
+User-agent: LINER Bot
+User-agent: liner-bot
+User-agent: LinerBot
+User-agent: Linguee Bot
+User-agent: Linkup Deep
+User-agent: LinkupBot
+User-agent: LiteLLM
+User-agent: LiteLLM Proxy
+User-agent: LiteLLM Python
+User-agent: LiteLLM Ruby
+User-agent: LLaMA
+User-agent: Llama
+User-agent: LlamaResearcher
+User-agent: LLM
+User-agent: LLM Pigeon
+User-agent: LLM Proxy
+User-agent: LLM Scraper
+User-agent: LLM Websearch
+User-agent: LLM-I
+User-agent: LLM-jp-Crawler
+User-agent: LLM-Scraper
+User-agent: llm-scraper
+User-agent: LLMFeeder
+User-agent: LLMs
+User-agent: llms.txt crawler bot
+User-agent: Local AI Chat
+User-agent: Local Hybrid Search RAG
+User-agent: Local RAG
+User-agent: Local RAG Agent
+User-agent: LocalAI
+User-agent: Lorph
+User-agent: Lovable
+User-agent: Lumo
+User-agent: Magistral
+User-agent: Magistral Medium
+User-agent: Magnus
+User-agent: MAI-DS-R1
+User-agent: MAI-Image
+User-agent: MalwareGPT
+User-agent: Manus
+User-agent: Manus Agent
+User-agent: Manus-User
+User-agent: MarketMuse
+User-agent: MBZUAI
+User-agent: MBZUAI Chatbot
+User-agent: MCP
+User-agent: Medium
+User-agent: Meltwater
+User-agent: Mem0
+User-agent: Meta Agent
+User-agent: Meta AI
+User-agent: Meta AI Crawler
+User-agent: Meta Llama
+User-agent: Meta search scraper
+User-agent: Meta-AI
+User-agent: Meta-External
+User-agent: meta-externalagent
+User-agent: Meta-ExternalAgent
+User-agent: meta-externalfetcher
+User-agent: Meta-ExternalFetcher
+User-agent: meta-webindexer
+User-agent: Meta-Webindexer
+User-agent: Meta.AI
+User-agent: MetaAI
+User-agent: MetaGPT
+User-agent: MetaTagBot
+User-agent: Middleware
+User-agent: Midjourney
+User-agent: midjourney
+User-agent: Mini AGI
+User-agent: minimal AGI
+User-agent: MiniMax
+User-agent: MiniMax-Agent
+User-agent: Mintlify
+User-agent: Mistral
+User-agent: Mistral Le Chat Agent
+User-agent: Mistral NeMo Instruct
+User-agent: Mistral OCR
+User-agent: Mistral Perflexity AI
+User-agent: mistral-large
+User-agent: mistral-medium
+User-agent: mistral-small
+User-agent: Mistral.ai
+User-agent: MistralAI-Index
+User-agent: MistralAI-Training
+User-agent: MistralAI-User
+User-agent: MistralAI-User/1.0
+User-agent: Mixtral
+User-agent: MobileLLM
+User-agent: ModatScanner
+User-agent: Molmo
+User-agent: Monica
+User-agent: MoonshotBot
+User-agent: Moshi
+User-agent: Mozilla-Tabstack
+User-agent: Muse
+User-agent: MyCentralAIScraperBot
+User-agent: Mycroft AI
+User-agent: NagetBot
+User-agent: Nano
+User-agent: Nano novellum
+User-agent: Nano Search
+User-agent: nanobot
+User-agent: Nanobrowser
+User-agent: nanochat
+User-agent: nanoclaw
+User-agent: Narrative
+User-agent: NBot
+User-agent: NBotCrawler
+User-agent: Needle
+User-agent: NeevaBot
+User-agent: NeevaSearch
+User-agent: Nerdcrawler
+User-agent: netEstate
+User-agent: NeticleCrawler
+User-agent: NetShelter ContentScan
+User-agent: NetSystemsResearch
+User-agent: Neural Text
+User-agent: NeuralSEO
+User-agent: newsai
+User-agent: NewsNow
+User-agent: NextChat
+User-agent: Nicecrawler
+User-agent: Niki-bot
+User-agent: NimbleCrawler
+User-agent: Nimbostratus-Bot
+User-agent: Ninja
+User-agent: Ninja - Chatbot AI
+User-agent: Ninja Deep Research
+User-agent: NinjaAI
+User-agent: NinjaAIBot
+User-agent: node-fetch
+User-agent: Node.js
+User-agent: NodeZero
+User-agent: Nokogiri
+User-agent: NotebookLM
+User-agent: NotebookLM Deep Research
+User-agent: Notion MCP Agent
+User-agent: Nova
+User-agent: Nova Act
+User-agent: Nova Premier
+User-agent: nova-premier-
+User-agent: NovaAct
+User-agent: Novellum
+User-agent: Novellum AI Crawl
+User-agent: Novellum Search
+User-agent: nullclaw
+User-agent: Nutch
+User-agent: Nuzzel
+User-agent: NV-Crawler
+User-agent: NVBot
+User-agent: NVIDIA-Bot
+User-agent: Nytheon
+User-agent: OAI SearchBot
+User-agent: OAI-Operator
+User-agent: OAI-SearchBot
+User-agent: OASIS
+User-agent: Octoparse
+User-agent: Octopus
+User-agent: Odin
+User-agent: OdinBot
+User-agent: OI-Crawler/Nutch
+User-agent: Ola
+User-agent: Oliver
+User-agent: Olivia
+User-agent: oLLM
+User-agent: OLM
+User-agent: OLMo
+User-agent: OLMo 2 Chatbot
+User-agent: Olmo Hybrid
+User-agent: OLMo-Crawler
+User-agent: OmniExplorer_Bot
+User-agent: OnalyticaBot
+User-agent: OneCrawl
+User-agent: Onyx
+User-agent: Open AI
+User-agent: Open Claw browser
+User-agent: Open Deep Research
+User-agent: Open Interpreter
+User-agent: Open Lovable
+User-agent: Open Source LLM
+User-agent: OpenAI
+User-agent: OpenAI Crawler
+User-agent: OpenAI CUA
+User-agent: OpenAI GPTBot
+User-agent: OpenAI Image Downloader
+User-agent: OpenAI Python
+User-agent: openai-python
+User-agent: openai-user
+User-agent: OpenAIContentCrawler
+User-agent: OpenBot
+User-agent: Openbot
+User-agent: OpenClaw
+User-agent: openclaw
+User-agent: OpenClaw Agent
+User-agent: opencode
+User-agent: OpenIndex
+User-agent: OpenIndexBot
+User-agent: OpenInterpreter
+User-agent: OpenLens AI
+User-agent: OpenLM
+User-agent: OpenPi
+User-agent: openpi
+User-agent: OpenRouter
+User-agent: openrouter
+User-agent: OpenText AI
+User-agent: Operator
+User-agent: Opus
+User-agent: OraBot
+User-agent: Orbis
+User-agent: Originality.ai
+User-agent: Outbrain
+User-agent: Outwrite
+User-agent: OVHcloud
+User-agent: OVHcloud AI Training
+User-agent: OWL
+User-agent: Owlin
+User-agent: Ox Alpha
+User-agent: OxyCopilot
+User-agent: Page Analyzer AI
+User-agent: PaLM 2
+User-agent: PandasAI
+User-agent: Pangram
+User-agent: PanGu Chat
+User-agent: PanguBot
+User-agent: Panscient
+User-agent: Paraphraser.io
+User-agent: peer39_crawler
+User-agent: PentestGPT
+User-agent: PentestGPT Research
+User-agent: Perflexity
+User-agent: Perplexity AI
+User-agent: Perplexity Chatbot
+User-agent: Perplexity Deep Research
+User-agent: Perplexity Image
+User-agent: Perplexity LLM
+User-agent: Perplexity pypi
+User-agent: Perplexity Research
+User-agent: Perplexity Scraper
+User-agent: Perplexity Search
+User-agent: Perplexity Stealth
+User-agent: Perplexity Web Scraper
+User-agent: Perplexity-Bot
+User-agent: Perplexity-Fetch
+User-agent: Perplexity-Pro
+User-agent: perplexity-py
+User-agent: Perplexity-Stealth
+User-agent: Perplexity-User
+User-agent: PerplexityBot
+User-agent: Petal
+User-agent: PetalBot
+User-agent: petalBot
+User-agent: PhantomJS
+User-agent: phi
+User-agent: phi-
+User-agent: Phind
+User-agent: PhindBot
+User-agent: Pichabot
+User-agent: PiplBot
+User-agent: PiplBot-Fetch
+User-agent: Pixmo
+User-agent: Playwright
+User-agent: Playwright Agentic AI
+User-agent: Playwright MCP
+User-agent: Playwright Stealth
+User-agent: PlaywrightCrawler
+User-agent: Plukkie
+User-agent: Poe
+User-agent: PoeBot
+User-agent: PoeSearchBot
+User-agent: Poggio
+User-agent: Poggio-Citations
+User-agent: Poseidon
+User-agent: Poseidon Research Crawler
+User-agent: Prerender
+User-agent: ProWrid
+User-agent: ProWritingAid
+User-agent: Proximic
+User-agent: proximic
+User-agent: PulsarRPA
+User-agent: Puppeteer
+User-agent: Python AI
+User-agent: python Ai
+User-agent: Python lxml
+User-agent: Python Scrapy
+User-agent: Python-requests
+User-agent: Python-urllib
+User-agent: PyTorch
+User-agent: PyTorch Lightning
+User-agent: qodercli
+User-agent: Qopywriter
+User-agent: Qopywriter.ai
+User-agent: Qualified
+User-agent: QualifiedBot
+User-agent: Quark
+User-agent: Querit-SearchBot
+User-agent: QueritBot
+User-agent: QuillBot
+User-agent: quillbot.com
+User-agent: Quora-Bot
+User-agent: Qwantbot
+User-agent: Qwantify
+User-agent: Qwen
+User-agent: Qwen Chat
+User-agent: Qwen Deep Research
+User-agent: Qwen LLM
+User-agent: Qwen-Agent
+User-agent: Qwen-Chat
+User-agent: QwenBot
+User-agent: QwenLM
+User-agent: AI RAG
+User-agent: RAG
+User-agent: RAG Agent
+User-agent: RAG Agent Cohere
+User-agent: RAG Azure AI
+User-agent: RAG Chatbot
+User-agent: RAG ChatGPT
+User-agent: RAG Database
+User-agent: RAG Database Routing
+User-agent: RAG IS
+User-agent: RAG LLM
+User-agent: RAG Pipeline
+User-agent: RAG Search
+User-agent: RAG with
+User-agent: RAG with Vercel AI SDK
+User-agent: RAGify Search
+User-agent: RAG-
+User-agent: RAG-as-a-Service
+User-agent: RAG-"
+User-agent: RAG_
+User-agent: RAG_VertexAI
+User-agent: RAG_with_search
+User-agent: Raptor
+User-agent: RAPTOR LLM
+User-agent: React Agent
+User-agent: ReAct AI Agent
+User-agent: Readability
+User-agent: Reasoning
+User-agent: Redis AI RAG
+User-agent: ReflectionBot
+User-agent: Reka Flash
+User-agent: Replicate
+User-agent: Replicate-Bot
+User-agent: Requests
+User-agent: ResearchBot
+User-agent: resec.ai
+User-agent: RestSharp
+User-agent: Retriever
+User-agent: Retrofit
+User-agent: Riddler
+User-agent: RiverBot
+User-agent: RobotSpider
+User-agent: RSS/XML Scraper
+User-agent: Ruby
+User-agent: Runner H
+User-agent: RunPod
+User-agent: Rust
+User-agent: Rytr
+User-agent: SaaS–AI
+User-agent: Sambanova
+User-agent: SaplingAI
+User-agent: Sarashina Search
+User-agent: SBIntuitionsBot
+User-agent: Scala
+User-agent: scaleai
+User-agent: Scalenut
+User-agent: Scrap
+User-agent: ScrapeGraph
+User-agent: Scrapegraph
+User-agent: Scrapegraph-ai
+User-agent: ScrapeGraphAI
+User-agent: Scrapeless
+User-agent: Scraper
+User-agent: Scraper Bot
+User-agent: Scraping Browser
+User-agent: Scrapling
+User-agent: Scrapy
+User-agent: Scrapy crawlspider
+User-agent: Scrapy Middleware
+User-agent: Scrapy Python
+User-agent: Scrapy selenium
+User-agent: Scrapy spider
+User-agent: Scrapy-LLM
+User-agent: scrapy-playwright
+User-agent: scrapy-playwright
+User-agent: scrapy-redis
+User-agent: Screaming Frog SEO Spider
+User-agent: ScriptBook
+User-agent: ScryBot
+User-agent: Search RAG
+User-agent: Search retrieval
+User-agent: SearchChat
+User-agent: Seed
+User-agent: Seekr
+User-agent: Selenium
+User-agent: Selenium WebDriver
+User-agent: SemrushBot
+User-agent: SemrushBot-OCOB
+User-agent: SemrushBot-SWA
+User-agent: SendGrid
+User-agent: Sentibot
+User-agent: SEO Content Machine
+User-agent: SEO Robot
+User-agent: SEObot
+User-agent: SerpApiBot
+User-agent: Serper
+User-agent: SeznamBot
+User-agent: Shap-User
+User-agent: ShapBot
+User-agent: Sidetrade
+User-agent: Sidetrade indexer bot
+User-agent: silkworm-dataset-fetcher/1
+User-agent: Simplified AI
+User-agent: Sitefinity
+User-agent: SiteSucker
+User-agent: skrape.ai
+User-agent: Skydancer
+User-agent: Skylark
+User-agent: SkypeUriPreview
+User-agent: Skyvern
+User-agent: Slackbot
+User-agent: SlickWrite
+User-agent: SmartBot
+User-agent: SmartScrape
+User-agent: SmartScraperGraph
+User-agent: SofyaBot
+User-agent: Sogou Spider
+User-agent: Sogou web spider
+User-agent: Sonic
+User-agent: Sora
+User-agent: Spawning AI
+User-agent: Spawning-ai
+User-agent: Spider
+User-agent: Spider Middleware
+User-agent: Spider/2
+User-agent: SpiderCreator
+User-agent: Spin Rewrite
+User-agent: Spinbot
+User-agent: Stability
+User-agent: Stable Diffusion
+User-agent: StableDiffusionBot
+User-agent: Stagehand
+User-agent: Stealth
+User-agent: StealthGPT
+User-agent: Sudowrite
+User-agent: SummalyBot
+User-agent: Super Agent
+User-agent: Superagent
+User-agent: SuperAGI
+User-agent: Surfer AI
+User-agent: Swiftbot
+User-agent: ScryBot
+User-agent: Taiko
+User-agent: TaraGroup Intelligent Bot
+User-agent: TavilyBot
+User-agent: TavilySearchAPIRetriever
+User-agent: TCBot
+User-agent: Tencent AI chatbot
+User-agent: Terra Cotta
+User-agent: TerraCotta
+User-agent: Text Blaze
+User-agent: Text Formatter
+User-agent: Text-RAG
+User-agent: TextCortex
+User-agent: thehive.ai
+User-agent: Thinkbot
+User-agent: Thinklab
+User-agent: Thordata
+User-agent: TikTokSpider
+User-agent: Timpibot
+User-agent: Tinybird
+User-agent: Together
+User-agent: Together AI
+User-agent: Together-Bot
+User-agent: TongyiBot
+User-agent: Trae
+User-agent: Traefik
+User-agent: TMeta-OmniCorpus
+User-agent: TBot-nutch 
+User-agent: ThinkChaos
+User-agent: TrendictionBot
+User-agent: Turnitin-Bot –
+User-agent: T2Bot
+User-agent: Turnitin
+User-agent: TurnitinBot
+User-agent: TwinAgent
+User-agent: txtbot
+User-agent: Tülu
+User-agent: uAgents
+User-agent: haystack-ai
+User-agent: UseAI
+User-agent: VelenPublicWebCrawler
+User-agent: Venice
+User-agent: Venus
+User-agent: VertexAISearchRetriever
+User-agent: Vidnami AI
+User-agent: Vision
+User-agent: VNPT 
+User-agent: VNPT AI Assistant
+User-agent: VNPT SmartBot
+User-agent: VNPT SmartReader
+User-agent: Vagabondo
+User-agent: ai-writer
+User-agent: AIWebIndex
+User-agent: wan
+User-agent: WARDBot
+User-agent: Web Search
+User-agent: Web Search Agent
+User-agent: web-crawlers
+User-agent: Web-Search-AI
+User-agent: WebChatGPT
+User-agent: WebCrawler-AI
+User-agent: WebExplorer
+User-agent: WebFetch
+User-agent: WebReaper
+User-agent: Webscrape
+User-agent: webscraping-ai-php
+User-agent: webscraping-ai-python
+User-agent: webscraping-ai-ruby
+User-agent: WebStripper
+User-agent: WebSurfer
+User-agent: WebText
+User-agent: WebVoyager
+User-agent: Webzio
+User-agent: Webzio-Extended
+User-agent: webzio-extended
+User-agent: WeSEE
+User-agent: Whisper
+User-agent: WizardLM
+User-agent: WolfGPT
+User-agent: WordAI
+User-agent: Wordtune
+User-agent: WormGPT
+User-agent: WPBot
+User-agent: wpbot
+User-agent: Writecream
+User-agent: WRITER Agent
+User-agent: WriterZen
+User-agent: Writescope
+User-agent: Writesonic
+User-agent: Wrtn
+User-agent: WRTNBot
+User-agent: WRTNBot crawler
+User-agent: xAI
+User-agent: xAI-Bot
+User-agent: xAI-Grok
+User-agent: xAI-SearchBot
+User-agent: xAI-Web-Crawler
+User-agent: XAIAgent
+User-agent: Xanthorox
+User-agent: xBot
+User-agent: XiaomiMiMoBot
+User-agent: Xiaowei
+
+User-agent: Yandex
+User-agent: YandexAdditional
+User-agent: YandexAdditionalBot
+User-agent: YandexBot
+User-agent: YepBot
+User-agent: ygs-scraper-bot
+User-agent: YiBot
+User-agent: YisouSpider
+User-agent: YiyanBot
+User-agent: YouBot
+User-agent: Zanista
+User-agent: ZanistaBot
+User-agent: Zero
+User-agent: Zero GTP
+User-agent: ZeroGP
+User-agent: ZeroGPT
+User-agent: ZeroSearch
+User-agent: ZeroStep
+User-agent: Zhipu
+User-agent: Zhuque
+User-agent: Zhuque AI Detector
+User-agent: Zimm
+User-agent: ZipchatBot
+Disallow: /
+# END AI Scrape Protect block
+
+# SEO and marketing crawlers that sell your data to other marketers
+User-agent: AhrefsBot
+User-agent: AhrefsSiteAudit
+User-agent: Awar
+User-agent: AwarioBot
+User-agent: AwarioSmartBot
+User-agent: Baiduspider
+User-agent: barkrowler
+User-agent: BLEXBot
+User-agent: DataForSeoBot
+User-agent: DBLBot
+User-agent: DomainStatsBot
+User-agent: dotbot
+User-agent: ImagesiftBot
+User-agent: LinkpadBot
+User-agent: majestic
+User-agent: MJ12bot
+User-agent: NetpeakCheckerBot
+User-agent: PetalBot
+User-agent: Rogerbot
+User-agent: Screaming Frog SEO Spider
+User-agent: SeekportBot
+User-agent: SemrushBot
+User-agent: SemrushBot-BA
+User-agent: SemrushBot-CT
+User-agent: SemrushBot-FT
+User-agent: SemrushBot-OCOB
+User-agent: SemrushBot-SI
+User-agent: seoscanners.net
+User-agent: SERankingBacklinksBot
+User-agent: serpstatbot
+User-agent: SiteAuditBot
+User-agent: Sogou
+User-agent: spbot
+User-agent: SplitSignalBot
+User-agent: zoominfobot
+Disallow: /
+#END SEO and marketing crawlers
