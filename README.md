@@ -61,8 +61,9 @@ https://perishablepress.com/ultimate-ai-block-list/
 ..........................................................................................
 
 # Updates: **
-## #WORKNG ON A NEW LIST: PUH!........ 261208, ready?!###
+## #WORKNG ON A NEW LIST: PUH!........ 261208, need to test the scripts ready?!###
 
+* Updated:261207:NYTT+INLAGT+ÄNDRAT+261207.txt
 * Updated:261207: robots.txt  #UPDATED:)
 * Updated:261207: ROBOTS-HTACCESSTOUSE.txt #UPDATED:)
 * Updated 260919: AI-SHIELD - UPDATED 
