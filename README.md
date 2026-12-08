@@ -64,6 +64,7 @@ https://perishablepress.com/ultimate-ai-block-list/
 ## #WORKNG ON A NEW LIST: PUH!........ 261208, ready?!###
 
 * Updated:261207: robots.txt  #UPDATED:)
+* Updated:261207: ROBOTS-HTACCESSTOUSE.txt #UPDATED:)
 * Updated 260919: AI-SHIELD - UPDATED 
 * Updated 260902: AI-SHIELD - UPDATED AND Changed name, better reflect what is does: AI -SCRAPER-SHIELD!!
 * Updated 260902: AI-SHIELD - UPDATED
