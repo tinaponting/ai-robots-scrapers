@@ -63,6 +63,7 @@ https://perishablepress.com/ultimate-ai-block-list/
 # Updates: **
 ## #WORKNG ON A NEW LIST: PUH!........ 261208, need to test the scripts ready?!###
 
+* Updated:261208: Hugo-config.yaml-nothanksAI Updated!
 * Updated 261208: Scripts for, drupal, js and php to use.
 * Updated 261208: Caddy files forAi protection.
 * Updated:261208: Fork of blockaai crawlers-AI wordpress robots.txt UPDATED260909:) robots.txt blocking wordpress plugin
