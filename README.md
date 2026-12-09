@@ -63,10 +63,11 @@ https://perishablepress.com/ultimate-ai-block-list/
 # Updates: **
 ## #WORKNG ON A NEW LIST: PUH!........ 261208, need to test the scripts ready?!###
 
+* Updated 2612+9: NGINX - Updated - #UPDATED:)
 * Updated 261208: READY MADE HTACCESS - #UPDATED:)
-* Updated:261208: ROBOTS-HTACCESSTOUSE.txt #UPDATED:)
-* Updated:261208: Hugo-config.yaml-nothanksAI Updated!
-* Updated 261208: Scripts for, drupal, js and php to use.
+* Updated:261208: ROBOTS-HTACCESSTOUSE.txt - #UPDATED:)
+* Updated:261208: Hugo-config.yaml-nothanksAI U - #UPDATED:)
+* Updated 261208: Scripts for, drupal, js and php to use. - #UPDATED:)
 * Updated 261208: Caddy files forAi protection.
 * Updated:261208: Fork of blockaai crawlers-AI wordpress robots.txt UPDATED260909:) robots.txt blocking wordpress plugin
 * Updated:261207: NYTT+INLAGT+ÄNDRAT+261207.txt
@@ -87,47 +88,10 @@ https://perishablepress.com/ultimate-ai-block-list/
 * Updated:260028: robots.txt  #CLEANED and updated:)
 * Updated 260720: AI-SHIELD:!!- to effective........blocked leitime bots.
 * Updated 260719: AI-SHIELD:!!! Ready to protect your blogs:)
-* SYNTAX CHECK: AI-SHIELD:!!! upload the new version when it ready!
-* Updated 260711: READY MADE HTACCESS
-* Updated 260711: nginx
-* Updated 260711: Kirby block Ai
-* Updated:260711: Hugo-config.yaml-nothanksAI
-* Updated 2607110: Haproxy
-* Updated:260711:  Fork of blockaai crawlers, renamned to:  Fork of blockaai crawlers-AI wordpress robots.txt
-* Updated 260711: Caddy files forAi protection.
-* Updated:260711: AI-SHIELD - updated with Latest Ai + AI scrapers
-* Updated:260711: LIGHTPD
-* Updated:260711: robots.txt
-* Updated:260711: ROBOTS-HTACCESSTOUSE.txt renamed from: ROBOTS-HTACCESS.txt
-* Updated:260325: LIGHTPD -added, fill in yourself!
-* Updated:260325: Hugo-config.yaml-nothanksAI - At LAst....
-* Updated:260325: BLOCK ai php - updated witn most scrapers hell! 
-* Updated:260307:  Fork of blockaai crawlers, renamned to:  Fork of blockaai crawlers-AI wordpress robots.txt
-* ADDED:260304: Strictpattern Ai, if they refuses to go away:)
-* Updated:260304: ROBOTS-HTACCESSTOUSE.txt renamed from: ROBOTS-HTACCESS.txt
-* Updated:260302: AI-SHIELD - updated with Latest Ai + AI scrapers
-* Updated:260301: ROBOTS-HTACCESS LIST,Caddy, Myhaccess, Haproxy, nginx - Forgot a useragent!
-* Updated 260223: nginx
-* Updated 260223: Haproxy
-* Updated 260223: Caddy files forAi protection.
-* Updated 260223: Myhaccess + ROBOTS-HTACCESS.txt
-* Updated 260211: ROBOTS-HTACCESS.txt
-* Updated 260128: AI-SHIELD
-* Updated 260127: Kirby block Ai
-* Updated 260127: Fork of blockaai crawlers
-* Updated 260124: nginx
-* Updated: 260122: Haproxy
-* Updated: 260122: Caddy
-* Updated: 260122: Myhaccess
-* Updated: 260122: ROBOTS-HTACCESS.txt - Latest and Cleaned up,checked:)
-* Updated: 261204 My htacces for peace from AI:)
-* Fork of blockaai crawlers.zip - Updated 251117 -with allowed and only forbidden useragen
- Extended version: https://bloggligan.com/robots.txt
-* Updated 260112 Perrishpresshtaccess.zip
-* Updated 260112 Perrishpressultimateblockailist.txt
 
+* Updated: 261204 - 261209
 * Updated 260107 - all txts updated:) 
-* Updated 250218 - 25121§ :)
+* Updated 250218 - 251212 :)
 * Updated 250909 - 251110
 * 240101 - 241230, updated All:)
 
