@@ -61,8 +61,9 @@ https://perishablepress.com/ultimate-ai-block-list/
 ..........................................................................................
 
 # Updates: **
-## #WORKNG ON A NEW LIST: PUH!........ 2612011, need to test the scripts ready?!###
+## #WORKNG ON A NEW LIST: PUH!........ 261212, Updated!###
 
+* Updated 2601211: AI-SHIELD- #UPDATED:)
 * Updated 261211: Kirby block AI - #UPDATED:)
 * Updated 261209: NGINX - Updated - #UPDATED:)
 * Updated 261208: READY MADE HTACCESS - #UPDATED:)
@@ -74,23 +75,7 @@ https://perishablepress.com/ultimate-ai-block-list/
 * Updated:261207: NYTT+INLAGT+ÄNDRAT+261207.txt
 * Updated:261207: robots.txt  #UPDATED:)
 * Updated:261207: ROBOTS-HTACCESSTOUSE.txt #UPDATED:)
-* Updated 260919: AI-SHIELD - UPDATED 
-* Updated 260902: AI-SHIELD - UPDATED AND Changed name, better reflect what is does: AI -SCRAPER-SHIELD!!
-* Updated 260902: AI-SHIELD - UPDATED
-* Updated:260902: Hugo-config.yaml-nothanksAI
-* Updated:260901 BLOCK ai php - corrected some errors
-* Updated 260829: Kirby block AI
-* Updated 260829: Fork of blockaai crawlers-AI wordpress robots.txt
-* Updated 260828: CADDY - Updated
-* Updated 260828: NGINX - Updated
-* Updated 260828: Haproxy - Updated
-* Updated 260828: READY MADE HTACCESS - Updated
-* Updated:260828: ROBOTS-HTACCESSTOUSE.txt  CLEANED and updated:)
-* Updated:260028: robots.txt  #CLEANED and updated:)
-* Updated 260720: AI-SHIELD:!!- to effective........blocked leitime bots.
-* Updated 260719: AI-SHIELD:!!! Ready to protect your blogs:)
-
-* Updated: 261204 - 261209
+* Updated: 261204 - 2610919
 * Updated 260107 - all txts updated:) 
 * Updated 250218 - 251212 :)
 * Updated 250909 - 251110
