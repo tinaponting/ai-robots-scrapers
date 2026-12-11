@@ -61,9 +61,10 @@ https://perishablepress.com/ultimate-ai-block-list/
 ..........................................................................................
 
 # Updates: **
-## #WORKNG ON A NEW LIST: PUH!........ 261208, need to test the scripts ready?!###
+## #WORKNG ON A NEW LIST: PUH!........ 2612011, need to test the scripts ready?!###
 
-* Updated 2612+9: NGINX - Updated - #UPDATED:)
+* Updated 261211: Kirby block AI - #UPDATED:)
+* Updated 261209: NGINX - Updated - #UPDATED:)
 * Updated 261208: READY MADE HTACCESS - #UPDATED:)
 * Updated:261208: ROBOTS-HTACCESSTOUSE.txt - #UPDATED:)
 * Updated:261208: Hugo-config.yaml-nothanksAI U - #UPDATED:)
