@@ -496,7 +496,6 @@ User-agent: GigaChat
 User-agent: GLM
 User-agent: GLM-
 User-agent: GLM-Bot
-User-agent: Go
 User-agent: gobrowser
 User-agent: GodMode
 User-agent: Google Gemini
@@ -1235,7 +1234,6 @@ User-agent: Xanthorox
 User-agent: xBot
 User-agent: XiaomiMiMoBot
 User-agent: Xiaowei
-
 User-agent: Yandex
 User-agent: YandexAdditional
 User-agent: YandexAdditionalBot
