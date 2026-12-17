@@ -61,8 +61,9 @@ https://perishablepress.com/ultimate-ai-block-list/
 ..........................................................................................
 
 # Updates: **
-## #WORKNG ON A NEW LIST: PUH!........ 261212, Updated!###
+## #WORKNG ON A NEW LIST: PUH!........ 261217, Updated!###
 
+* Updated 2601211: All UPDATED, Removed, Go, Google thinks it is them!- #UPDATED:)
 * Updated 2601211: AI-SHIELD- #UPDATED:)
 * Updated 261211: Kirby block AI - #UPDATED:)
 * Updated 261209: NGINX - Updated - #UPDATED:)
