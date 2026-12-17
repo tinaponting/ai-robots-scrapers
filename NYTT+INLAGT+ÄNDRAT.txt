@@ -785,6 +785,188 @@ SofyaBot
 Test ai (KANE AI)
 https://www.testmuai.com/
 
+.........................................
+#261217
+REMOVED: Go, Google thinks it them!
+
+
+AgentTrustBot
+AgentTrustBot/1.0
+AgentDataBot
+AonsightMetaBot
+AGI Agent
+AIWebIndex/2.0
+ant-html
+artsdata-crawler
+apifywebsitecontentcrawler 
+AviationAI
+Augment-WebFetch
+User-agent: Andibot
+User-agent: Anomura
+User-agent: ApifyBot
+User-agent: ApifyWebsiteContentCrawler
+User-agent: Aranet-SearchBot
+
+BeansLLM-CorpusBot
+BixelBot
+BuddyBot
+BokieMetadataBot
+bozzy-financeagent/1.0
+BundlabsBot
+
+ChatGPT-Agent
+ChatGPT-User
+Claude-Agent
+Claude-SearchBot
+Claude-User
+Claude-Web
+ClaudeBot
+ClawBot
+ClonityBot/1.0
+Cloudbrowser
+CogBot
+CogBot/1.0
+CopyleaksBot
+correctness-judge prefetch
+CragCrawler
+CrawlForge-SiteIdentity/1.0
+CrolBot/0.1
+CartAI Agentic Commerce
+User-agent: Channel3Bot
+User-agent: ChatGLM-Spider
+User-agent: ChatGPT Agent
+User-agent: Claude-Agent
+User-agent: Claude-Code
+User-agent: CledaraBot
+User-agent: Code
+User-agent: Codex
+CohereBot
+Cursor?
+
+DigitalOceanGradientAICrawler?
+DesearchBot
+Diffbot
+Dot
+DataInsideBot 
+dulenobot
+Dola-SearchBot
+Diffbot-User
+
+ElevenlabsBot
+ElevenlabsCrawler
+EnrikCrawler/1.0
+Epochal-Search/1.0
+Element451Bot
+Exa
+ExaBot
+ExaSearchBot
+ExaUser
+
+firmafakta-crawler
+FreeSerpAIBot/1.0
+FreshBot
+User-agent: FreeSerpAIBot
+
+GeneralRetrievalBot
+GiantCrawler
+GrapescaleBot/1.0
+Gemini AI Agent?
+Google-Jetski-Antigravity
+
+HatchFeed/1.0
+User-agent: HarkBot
+User-agent: HatchFeed
+Haiku-SearchBot
+
+IbouBot
+ImageDumpBot
+Involve-Pro
+InvolveAI
+InvolvePro
+User-agent: Instinct ?
+
+KapllanBot/1.0
+KeenableBot
+KiroServer
+KarlaCrawler
+KernelSearchBot?
+
+LangSmith
+LCC ?
+LastBotCapture 
+LeadBaseBot
+LinkupBot?
+
+mcpsee-observatory
+MeltwaterNews
+MLflow
+micro-crawl
+
+?
+User-agent: Manus-User
+User-agent: MistralAI-Index
+User-agent: MistralAI-Training
+User-agent: MistralAI-User
+User-agent: MistralAI-User/1.0
+User-agent: MoonshotBot
+moonspider
+Mozilla-Tabstack
+User-agent: Muse
+
+NagetBot?
+NavuBot?
+
+OAI-AdsBot
+OAI-SearchBot
+OrimaResearchBot/0.1
+OutreachAI
+OctenSearchBot
+OnirocoCrawler
+
+Perplexity-User
+Payhawk Invoice Fetching Agent
+PerplexityBot
+PixelLM
+pixellm-research-pilot
+Polias-KI
+PoliasBot
+PoliasBot/0.1
+PageHubBot
+PoweredByBot
+ProRataInc
+
+QwenCode
+Querit-SearchBot
+QueritBot
+
+Reflectionbot
+RefonteLearningPartnershipBot 
+research-pilot
+RetrievalBot
+recraft-image-dataset
+
+SEOJuice-SearchBot
+SiteAudit
+Sofya-User
+SofyaBot
+SalamandraVLM
+SunriseTranscriptionReach
+ScryBot ??
+SBIntuitionsBot?
+SperidLabsResearchCrawler
+
+TalarionFrontierCrawler
+txtbot 
+
+WPCensusBot/1.0
+waltercobot
+WalterCoBot
+webapp-mapper/0.1
+YTMeta-OmniCorpus
+
+
+SEO:
+ClarityBot/0.1
 ::::::::::::::::::::::::::::::::::::::
 --------------------------------------
-# UPDATED: 261213
+# UPDATED: 261217
