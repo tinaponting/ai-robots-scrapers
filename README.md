@@ -58,6 +58,7 @@ https://perishablepress.com/ultimate-ai-block-list/
 
 ###  DOWNLOAD THE LATEST Ngix, htaccess above!!
 
+* ADD TO WELL KNOWN FOlder, tdm rep.
 ..........................................................................................
 
 # Updates: **
